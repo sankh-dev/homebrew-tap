@@ -1,25 +1,25 @@
 class Sankh < Formula
   desc "Blow the conch. Run your APIs. A folder of curl files as an API collection."
   homepage "https://sankh.dev"
-  version "0.13.2"
+  version "0.13.3"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/sankh-dev/sankh/releases/download/v0.13.2/sankh-aarch64-apple-darwin.tar.xz"
-      sha256 "1a1b4f82cf6a413a0829e042e414a506852255f379fa99904d3ef39a4dc831ae"
+      url "https://github.com/sankh-dev/sankh/releases/download/v0.13.3/sankh-aarch64-apple-darwin.tar.xz"
+      sha256 "5a064b69e748bd47b903061fda629a1a880555f0f3efcca78ac0635df54f25b5"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/sankh-dev/sankh/releases/download/v0.13.2/sankh-x86_64-apple-darwin.tar.xz"
-      sha256 "3764efe63c5ea0c35d38ebd89a4d8f804c59c224fa14c9b0ab854747940020d9"
+      url "https://github.com/sankh-dev/sankh/releases/download/v0.13.3/sankh-x86_64-apple-darwin.tar.xz"
+      sha256 "75fdaff1d198e9670b48730c150fbd36ad2a75d9597da7aa0e27b200fe0fabb3"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/sankh-dev/sankh/releases/download/v0.13.2/sankh-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "6fdf04ca1852d2e9f65e2e8570624c84bcbfe4b360629c877d95b659cefd5e36"
+      url "https://github.com/sankh-dev/sankh/releases/download/v0.13.3/sankh-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "8cb3cf527d2ceff72248e0b0d258ae9e2be683f8092108edbbcea38367063949"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/sankh-dev/sankh/releases/download/v0.13.2/sankh-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "c3fb6182884bf4bb181cd7522fe7bceebefe06fb66fd95303b42fdcb53905812"
+      url "https://github.com/sankh-dev/sankh/releases/download/v0.13.3/sankh-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "efbb7bda7c185bd7580334c7e605e440346f5acfc883f725ff40cf183f08a864"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
